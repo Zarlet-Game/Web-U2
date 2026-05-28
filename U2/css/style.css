@@ -1,0 +1,91 @@
+html, body {
+                margin: 0;
+                padding: 0;
+            }
+
+            html {
+                font-size: 10px;
+                background-color: #a9a9a9;
+            }
+
+            body {
+                height:800px;
+                width: 90%;
+                margin: 0 auto;
+                background-color:black;
+            }
+
+            .top {
+                text-align:center;
+                width: 100%;
+                max-height: 999999px;
+                font-size:2rem;
+                color: red;
+            }
+
+            main{
+                display: flex;
+
+            }
+
+            .nav1 {
+        
+                height: 10px;
+                background-color:;
+                display: flex;
+                margin-bottom: 400px;
+                padding:2%;
+
+                
+            }
+                .nav1 ul {
+                    padding: 1%;
+                    list-style-type: none;
+                    flex: 2;
+                    display: flex;
+                }
+
+
+                .nav1 li{
+                    padding:3%;
+                    display: inline;
+                    text-align: center;
+                    flex: 1;
+                }
+
+                .nav1 a {
+                    display: inline-block;
+                    font-size: 3rem;
+                    text-transform: uppercase;
+                    text-decoration: none;
+                    color: green;
+                }
+                .nav1 a:hover{
+                    color: red;
+                    text-decoration:underline;
+                }
+
+            article {
+                
+                height:400px;
+                width:50%;
+                background-color: white;
+                padding: 1%;
+                flex: 4;
+            }
+
+            p{
+            
+                color: black;
+                font-size: 2.6rem;
+                line-height: 1.5;
+            }
+
+            h2 {
+                font-size: 3rem;
+                text-align: center;
+            }
+
+            footer{
+                margin-top:10px;
+            }

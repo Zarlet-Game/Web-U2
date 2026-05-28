@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<!-- Sets the document language -->
+<html lang="en">
+
+    <!-- Pre content controll -->
+    <head>
+        <!-- Ensures language/characters funcion (mostly a safty thing and has no reason not to be added -->
+        <meta charset="utf-8" />
+
+        <!-- Used to ensure the webpage is scaled to the screen so different devices all see/have the same layout -->
+        <meta name="viewport" content="width=device-width" />
+
+        <!-- Sets the websites page/tab name -->
+        <title>Mythology</title>
+
+        <!-- Calls the specified css doc with the specs for the website layout -->
+        <link href="css/style.css" rel="stylesheet" />
+
+        <!-- CSS -->
+        <style>
+            html, body {
+                margin: 0;
+                padding: 0;
+            }
+
+            html {
+                font-size: 10px;
+                background-color: #a9a9a9;
+            }
+
+            body {
+                height:800px;
+                width: 90%;
+                margin: 0 auto;
+                background-color:black;
+            }
+
+            .top {
+                text-align:center;
+                width: 100%;
+                max-height: 999999px;
+                font-size:2rem;
+                color: red;
+            }
+
+            main{
+                display: flex;
+
+            }
+
+            .nav1 {
+        
+                height: 50px;
+                background-color:;
+                display: flex;
+                margin-bottom: 400px;
+                padding:2%;
+
+                
+            }
+                .nav1 ul {
+                    padding: 1%;
+                    list-style-type: none;
+                    flex: 2;
+                    display: flex;
+                }
+
+
+                .nav1 li{
+                    padding:3%;
+                    display: inline;
+                    text-align: center;
+                    flex: 1;
+                }
+
+                .nav1 a {
+                    display: inline-block;
+                    font-size: 3rem;
+                    text-transform: uppercase;
+                    text-decoration: none;
+                    color: green;
+                }
+                .nav1 a:hover{
+                    color: red;
+                    text-decoration:underline;
+                }
+
+            article {
+                
+                height:200px;
+                width:50%;
+                background-color: white;
+                padding: 1%;
+                flex: 4;
+            }
+
+            p{
+            
+                color: black;
+                font-size: 2.6rem;
+                line-height: 1.5;
+            }
+
+            h2 {
+                font-size: 3rem;
+                text-align: center;
+            }
+
+            footer{
+                margin-top:10px;
+            }
+
+        </style>
+    </head>
+
+    
+    <body>
+
+        <!-- Site name  -->
+        <div class="top">
+            <h1>
+                <a href="http://localhost:53396/Plugg/Webbutveckling/Project/U2/Mythology%20Main.html">Mythology</a>
+            </h1>
+        </div>
+
+        <!-- Main Menu Navigation -->
+        <div class="nav1">
+            <nav>
+                <!-- Links to sub pages -->
+                <ul>
+                    
+                    <li> <a href="http://localhost:53396/Plugg/Webbutveckling/Project/U2/Mythology%20Odin.html">Odin<img src="images/Odin.png" alt="Image of the norse god Odin sitting on his throne with his ravens Hugin and Munin" /></a></li>
+                    <li><a href="http://localhost:53396/Plugg/Webbutveckling/Project/U2/Mythology%20Thor.html">Thor<img src="images/Thor.png" alt="Image of the norse god Thor riging his chairiot and wielding his hammer Mjölnir" /></a></li>   
+                    <li><a href="http://localhost:53396/Plugg/Webbutveckling/Project/U2/Mythology%20Loke.html">Loke<img src="Images/Loke1.png" alt="Image of the norse god Loke" /></a></li>
+                </ul>
+
+                <!-- Search Function -->
+                <form>
+                    <input type="search" name="q" placeholder="Search" />
+                    <input type="submit" value="Go" />
+                </form>
+            </nav>
+        </div>
+
+        <!-- Page main content -->
+        <main>
+
+            <article>
+                <h2>Welcome</h2>
+
+
+                <p>
+                    Mythology is a site where you can find and learn about three gods from Norse mythology
+                    Thor, Odin and Loke
+                </p>
+
+            </article>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </main>
+
+        <!-- Main footer for copyright notice -->
+        <footer>
+            <p>@Copyright 2090 by me. No rights reserved</p>
+        </footer>
+
+    
+
+
+
+        <!-- Unfinished Advanced version -->
+        <!-- Top text/Name of the webpage
+        <div class="top" >
+            <div>
+                <h1>Mythology</h1>
+            </div>
+        </div>
+
+        <!-- Main menu navigation controll
+        <div class="znav" style="width:100%";>
+            <div id="znav" class="maxwidht" style="vertical-align:middle; padding:5px"; width:auto;>
+                <table class="maxwidht" style="width:auto";>
+                    <tbody>
+                        <tr>
+                            <td valign="middle">
+                                <nav class="nav">
+                                    <a href="#"> Odin
+                                        <img alt="Image of the norse god Odin sitting on his throne with his ravens Hugin and Munin" src="images/Odin.png" />
+                                    </a>
+                                    <a href="#"> Thor
+                                        <img alt="Image of the norse god Thor riging his chairiot and wielding his hammer Mjölnir" src="images/Thor.png" />
+                                    </a>
+                                    <a href="#"> Loke
+                                        <img alt="Image of the norse god Loke" src="images/Loke.png" />
+                                    </a>
+                                </nav>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+
+         Article Navigation controll
+        <nav class="nav2">
+            <ul>
+                <li><a href="#">Previus</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Next</a></li>
+            </ul>
+        </nav>
+        -->
+
+
+
+
+
+
+
+    </body>
+
+
+</html>
